@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: guestbook-ui
   labels:
-    tier: we
+    tier: web
 spec:
   ports:
   - port: 80
